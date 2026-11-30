@@ -59,3 +59,18 @@
     - Upstream: [`suno-ai-farm/suno-style-tag-dictionary`](https://github.com/suno-ai-farm/suno-style-tag-dictionary) & [`suno-ai-farm/awesome-ai-music-prompts`](https://github.com/suno-ai-farm/awesome-ai-music-prompts)
     - Location: `audio-generation/cross-platform-and-tags/`
     - License: MIT License — Copyright (c) 2026 Song AI Farm
+
+13. **Code-Rendered Launch Films & Motion Graphics Skills (`motion-graphics-skills`)**
+    - Upstream: [`charlie947/motion-graphics-skills`](https://github.com/charlie947/motion-graphics-skills)
+    - Location: `.claude/skills/{animated-chart,apple-launch-film,brand-intake,launch-video,loop-cover,milestone-reveal,model-showdown,motion-brief-writer,motion-effects,motion-prompt-writer,newsletter-promo,reel-export,reference-to-motion,title-sequence-3d,vox-explainer}/`
+    - License: MIT License — Copyright (c) 2026 Charlie Hills
+
+14. **3Blue1Brown-Style Mathematical Animation Skills (`manim_skill` MIT Subset)**
+    - Upstream: [`adithya-s-k/manim_skill`](https://github.com/adithya-s-k/manim_skill)
+    - Location: `.claude/skills/{manim-composer,manimce-best-practices}/` *(excludes `manimgl-best-practices` which carries CC BY-NC-SA 4.0)*
+    - License: MIT License — Copyright (c) 2026 Adithya S Kolavi
+
+15. **HeyGen AI Avatar, Presenter Video & Translation Skills (`heygen-com/skills`)**
+    - Upstream: [`heygen-com/skills`](https://github.com/heygen-com/skills)
+    - Location: `.claude/skills/{heygen-avatar,heygen-video,heygen-translate}/`
+    - License: MIT License — Copyright (c) 2026 HeyGen

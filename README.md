@@ -31,8 +31,8 @@ sequenceDiagram
 ```
 
 ### Supported Agentic IDEs Out-of-the-Box:
-* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 30 skills via [`.agents/skills.json`](.agents/skills.json).
-* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 30 skills inside [`.claude/skills/`](.claude/skills/).
+* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 50 skills via [`.agents/skills.json`](.agents/skills.json).
+* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 50 skills inside [`.claude/skills/`](.claude/skills/).
 * **Cursor**: Automatically reads [`.cursorrules`](.cursorrules).
 * **Windsurf**: Automatically reads [`.windsurfrules`](.windsurfrules).
 * **GitHub Copilot & VS Code**: Automatically reads [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
@@ -84,7 +84,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 ├── THIRD_PARTY_NOTICES.md                    <-- Upstream Open-Source Notices
 ├── requirements.txt                          <-- Unified Python Dependencies
 ├── llms.txt                                  <-- Standardized Machine-Readable LLM Ingestion Map
-├── .claude/skills/                           <-- 30 Native Agent Skills (Video Prompting, Suno v6, ElevenLabs, Film Direction, Research, HyperFrames)
+├── .claude/skills/                           <-- 50 Native Agent Skills (Video Prompting, Motion Graphics, Manim, HeyGen, Suno v6, ElevenLabs, Research, HyperFrames)
 ├── .agents/skills.json                       <-- Native Antigravity Discovery Map pointing to .claude/skills
 │
 ├── video-generation/                         <-- High-End Cinematography & Video Engine
