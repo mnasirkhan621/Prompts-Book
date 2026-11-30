@@ -42,6 +42,7 @@ Prompts Book is an open-source, production-grade prompt engineering framework an
 
 ## Agentic Skills & Studio Automation (.claude/skills/ & .agents/skills.json)
 - Video Generation & Directing: cinematic-director, image-generation, video-use, video-prompting, kling-3-prompting, narrative-film-direction, character-continuity, veo, veo-multi-shot, veo-setup, video-loop, shortfilm-prompt, seedance-prompt, seedance-viral-hook
+- Higgsfield AI CLI, Studio & MCP: higgsfield-generate, higgsfield-soul-id, higgsfield-faceless-video, higgsfield-product-photoshoot, higgsfield-youtube-thumbnail, higgsfield-marketplace-cards, higgsfield-brandkit, higgsfield-websites, higgsfield-mcp
 - Code Motion Graphics (HTML/MP4): animated-chart, apple-launch-film, brand-intake, launch-video, loop-cover, milestone-reveal, model-showdown, motion-brief-writer, motion-effects, motion-prompt-writer, newsletter-promo, reel-export, reference-to-motion, title-sequence-3d, vox-explainer
 - Math/Science Explainer & AI Avatars: manim-composer, manimce-best-practices, manim-video, heygen-avatar, heygen-video, heygen-translate
 - Audio, Music & Voice Generation: suno-engineer, lyric-writer, pronunciation-specialist, elevenlabs-music, elevenlabs-sound-effects, elevenlabs-tts

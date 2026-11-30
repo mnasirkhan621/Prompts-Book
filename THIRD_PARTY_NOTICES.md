@@ -89,3 +89,13 @@
     - Upstream: [`browser-use/video-use`](https://github.com/browser-use/video-use)
     - Location: `.claude/skills/video-use/`, `.claude/skills/manim-video/`, and `tools-and-workflows/video-use/`
     - License: MIT License — Copyright (c) 2026 Browser Use
+
+19. **Official Higgsfield AI CLI & Studio Agent Skills (`higgsfield-ai/skills`)**
+    - Upstream: [`higgsfield-ai/skills`](https://github.com/higgsfield-ai/skills)
+    - Location: `.claude/skills/{higgsfield-generate,higgsfield-soul-id,higgsfield-product-photoshoot,higgsfield-youtube-thumbnail,higgsfield-marketplace-cards,higgsfield-brandkit,higgsfield-faceless-video,higgsfield-websites}/` *(cross-references updated in `higgsfield-generate/SKILL.md` to point directly to `higgsfield-faceless-video`)*
+    - License: MIT License — Copyright (c) 2026 Higgsfield AI
+
+20. **Higgsfield Remote MCP Connector Skill (`higgsfield-mcp`)**
+    - Upstream: [`robonuggets/higgsfield-skill`](https://github.com/robonuggets/higgsfield-skill)
+    - Location: `.claude/skills/higgsfield-mcp/SKILL.md` *(modified: renamed skill identifier/folder from `higgsfield` to `higgsfield-mcp` to avoid conflict with the official Higgsfield CLI skill suite)*
+    - License: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) — Copyright (c) 2026 RoboLabs
