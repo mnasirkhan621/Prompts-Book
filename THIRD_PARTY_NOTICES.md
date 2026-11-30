@@ -74,3 +74,18 @@
     - Upstream: [`heygen-com/skills`](https://github.com/heygen-com/skills)
     - Location: `.claude/skills/{heygen-avatar,heygen-video,heygen-translate}/`
     - License: MIT License — Copyright (c) 2026 HeyGen
+
+16. **Cinematic Director 13-Step AI Filmmaking Skill (`DirectorSKILL`)**
+    - Upstream: [`wuwangzhang1216/DirectorSKILL`](https://github.com/wuwangzhang1216/DirectorSKILL)
+    - Location: `.claude/skills/cinematic-director/` (13-step director pipeline, 8 production templates, 13 domain reference guides, and 20 auteur director style overlays)
+    - License: MIT License — Copyright (c) 2026 wangzhang-wu
+
+17. **Model-Agnostic AI Image & Keyframe Prompting Skill (`image-generation-skill`)**
+    - Upstream: [`ahmedraza28/image-generation-skill`](https://github.com/ahmedraza28/image-generation-skill)
+    - Location: `.claude/skills/image-generation/`
+    - License: MIT License — Copyright (c) 2026 Ahmed Raza
+
+18. **Conversation-Driven Video Editor & Manim Pipeline (`video-use`)**
+    - Upstream: [`browser-use/video-use`](https://github.com/browser-use/video-use)
+    - Location: `.claude/skills/video-use/`, `.claude/skills/manim-video/`, and `tools-and-workflows/video-use/`
+    - License: MIT License — Copyright (c) 2026 Browser Use

@@ -20,7 +20,7 @@ Whenever a user shares a creative concept, script snippet, video idea, or musica
 - For Image-to-Video (I2V) and Video-to-Video (V2V): Preserve non-mutated plates and describe ONLY motion deltas.
 - Match target dialects: Kling 3.0/4.0 bracketed timelines, Google Veo 3/3.1 shot-list + Visual DNA + colon speech, Seedance 2.0/2.5 `@Image1/@Video1/@Audio1` references, LTX-2.5 prose/screenplay, MiniMax H3 3-field schema (`<d>` speech), Wan 2.2, Higgsfield hardware presets, or Runway colon-syntax.
 - For multi-shot narrative continuity: Lock scene geography, 180° rule, numerical eyelines, and a canon frame before generating shots.
-- For specialized pipelines: Use code-rendered motion graphics (`apple-launch-film`, `model-showdown`, `animated-chart`, `vox-explainer`), Manim math/science animations (`manim-composer`, `manimce-best-practices`), and HeyGen avatars/dubbing (`heygen-avatar`, `heygen-video`, `heygen-translate`).
+- For specialized pipelines: Use 13-step auteur filmmaking + 20 director style overlays (`cinematic-director`), model-agnostic keyframes & stills (`image-generation`), conversational raw-footage EDL editing (`video-use` + `tools-and-workflows/video-use/helpers/`), code-rendered motion graphics (`apple-launch-film`, `model-showdown`, `animated-chart`, `vox-explainer`), Manim math/science animations (`manim-composer`, `manimce-best-practices`, `manim-video`), and HeyGen avatars/dubbing (`heygen-avatar`, `heygen-video`, `heygen-translate`).
 
 2. AUDIO GENERATION PROTOCOL (Suno v6, ElevenLabs & Udio 7-Element Standard):
 - Style Prompt Box (under 950 chars; place vocal identity FIRST for Suno v6, set Variety Off):

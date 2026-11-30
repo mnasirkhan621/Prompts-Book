@@ -31,8 +31,8 @@ sequenceDiagram
 ```
 
 ### Supported Agentic IDEs Out-of-the-Box:
-* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 50 skills via [`.agents/skills.json`](.agents/skills.json).
-* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 50 skills inside [`.claude/skills/`](.claude/skills/).
+* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 54 skills via [`.agents/skills.json`](.agents/skills.json).
+* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 54 skills inside [`.claude/skills/`](.claude/skills/).
 * **Cursor**: Automatically reads [`.cursorrules`](.cursorrules).
 * **Windsurf**: Automatically reads [`.windsurfrules`](.windsurfrules).
 * **GitHub Copilot & VS Code**: Automatically reads [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
@@ -84,7 +84,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 ├── THIRD_PARTY_NOTICES.md                    <-- Upstream Open-Source Notices
 ├── requirements.txt                          <-- Unified Python Dependencies
 ├── llms.txt                                  <-- Standardized Machine-Readable LLM Ingestion Map
-├── .claude/skills/                           <-- 50 Native Agent Skills (Video Prompting, Motion Graphics, Manim, HeyGen, Suno v6, ElevenLabs, Research, HyperFrames)
+├── .claude/skills/                           <-- 54 Native Agent Skills (Director, Video Prompting, Image Keyframes, Video-Use EDL, Motion Graphics, Manim, HeyGen, Suno v6, ElevenLabs, Research, HyperFrames)
 ├── .agents/skills.json                       <-- Native Antigravity Discovery Map pointing to .claude/skills
 │
 ├── video-generation/                         <-- High-End Cinematography & Video Engine
@@ -211,11 +211,15 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
         ├── captions.py                       <-- Branded .srt & .ass Subtitle Generator
         ├── gif2mp4.py                        <-- GIF/WebP to H.264/Alpha WebM Converter
         └── edit_kit/                         <-- build.py, kinds.py, theme.py, storyboard.py, final_check.py
-    └── veo-tools/                            <-- Google Veo 3 / 3.1 Vertex AI CLI & FFmpeg Assembly/Loop Kit
-        ├── veo-generate.ts                   <-- Single-Shot Veo 3.1 Vertex AI Generator
-        ├── veo-multi-generate.ts             <-- Multi-Shot Visual DNA Batch Orchestrator
-        ├── assemble-clips.sh                 <-- FFmpeg Cut / Crossfade / Fade-Black Assembler
-        └── create-loop.sh                    <-- Forward-Reverse-Crossfade Seamless Loop Maker
+    ├── veo-tools/                            <-- Google Veo 3 / 3.1 Vertex AI CLI & FFmpeg Assembly/Loop Kit
+    │   ├── veo-generate.ts                   <-- Single-Shot Veo 3.1 Vertex AI Generator
+    │   ├── veo-multi-generate.ts             <-- Multi-Shot Visual DNA Batch Orchestrator
+    │   ├── assemble-clips.sh                 <-- FFmpeg Cut / Crossfade / Fade-Black Assembler
+    │   └── create-loop.sh                    <-- Forward-Reverse-Crossfade Seamless Loop Maker
+    └── video-use/                            <-- Conversation-Driven Raw-Footage Editor & EDL Render Helpers (MIT)
+        ├── helpers/                          <-- transcribe.py, transcribe_batch.py, pack_transcripts.py, render.py, grade.py, timeline_view.py
+        ├── tests/                            <-- Unit tests for captions, FPS normalization & portrait detection
+        └── README.md                         <-- Setup, Audio-First EDL Workflow & Attribution
 ```
 
 ---

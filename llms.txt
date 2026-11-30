@@ -41,9 +41,9 @@ Prompts Book is an open-source, production-grade prompt engineering framework an
 - Viral Script Engineering: 150 WPM pacing, retention arcs, and AI-tell elimination. (video-generation/youtube-research-and-scripts/viral-script-engineering-and-linting.md)
 
 ## Agentic Skills & Studio Automation (.claude/skills/ & .agents/skills.json)
-- Video Generation & Directing: video-prompting, kling-3-prompting, narrative-film-direction, character-continuity, veo, veo-multi-shot, veo-setup, video-loop, shortfilm-prompt, seedance-prompt, seedance-viral-hook
+- Video Generation & Directing: cinematic-director, image-generation, video-use, video-prompting, kling-3-prompting, narrative-film-direction, character-continuity, veo, veo-multi-shot, veo-setup, video-loop, shortfilm-prompt, seedance-prompt, seedance-viral-hook
 - Code Motion Graphics (HTML/MP4): animated-chart, apple-launch-film, brand-intake, launch-video, loop-cover, milestone-reveal, model-showdown, motion-brief-writer, motion-effects, motion-prompt-writer, newsletter-promo, reel-export, reference-to-motion, title-sequence-3d, vox-explainer
-- Math/Science Explainer & AI Avatars: manim-composer, manimce-best-practices, heygen-avatar, heygen-video, heygen-translate
+- Math/Science Explainer & AI Avatars: manim-composer, manimce-best-practices, manim-video, heygen-avatar, heygen-video, heygen-translate
 - Audio, Music & Voice Generation: suno-engineer, lyric-writer, pronunciation-specialist, elevenlabs-music, elevenlabs-sound-effects, elevenlabs-tts
 - Creator Onboarding & Brand: about-me, bullseye, design-system
 - YouTube Research & Strategy: research, analyse, channel-analysis, outlier-pulse, breakout-detector, study, video-breakdown
@@ -57,6 +57,7 @@ Prompts Book is an open-source, production-grade prompt engineering framework an
 - Interactive Prompt Compiler: tools-and-workflows/prompt_compiler.py
 - Native Model Context Protocol (MCP) Server: tools-and-workflows/mcp-server/server.py
 - Google Veo 3.1 CLI & Loop Tools: tools-and-workflows/veo-tools/veo-generate.ts, veo-multi-generate.ts, assemble-clips.sh, create-loop.sh
+- Video-Use Raw-Footage EDL Helpers: tools-and-workflows/video-use/helpers/render.py, transcribe.py, transcribe_batch.py, pack_transcripts.py, grade.py, timeline_view.py
 - YouTube Research Suite: tools-and-workflows/youtube-research/yt.py, reel_fetch.py, thumbs.py, script_check.py
 - HyperFrames Video Edit Kit: tools-and-workflows/hyperframes-edit-kit/transcribe.py, tighten.py, captions.py, gif2mp4.py, edit_kit/build.py, storyboard.py, final_check.py
 

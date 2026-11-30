@@ -34,7 +34,10 @@ Whenever a user prompts you with:
    - For **LTX-2.5 / MiniMax H3 / Seedance 2.5 / Wan 2.2 / Ovi**: Load the exact per-model schema from `.claude/skills/video-prompting/SKILL.md` (`references/models/<model>/prompting.md`).
    - For **Multi-Shot Narrative Direction & Character Continuity**: Enforce the 180° rule, degree eyelines, master keyframe coverage, and continuity sheets via `.claude/skills/narrative-film-direction/SKILL.md` and `.claude/skills/character-continuity/SKILL.md`.
    - For **Shortfilm Director Mode**: Apply the 5-Stage Shot-List Methodology & 28 genre templates in `video-generation/shortfilm-director/` (`.claude/skills/shortfilm-prompt/SKILL.md`).
-   - For **Code-Rendered Motion Graphics, Manim Explainers & HeyGen Avatars**: Route to `.claude/skills/` (`apple-launch-film`, `model-showdown`, `animated-chart`, `title-sequence-3d`, `vox-explainer`, `manim-composer`, `manimce-best-practices`, `heygen-avatar`, `heygen-video`, `heygen-translate`).
+   - For **13-Step Auteur Directing & Director Style Overlays**: Route through `.claude/skills/cinematic-director/SKILL.md` (`20` director styles, `13` production guides, `8` templates).
+   - For **Model-Agnostic Keyframe & Storyboard Stills**: Route through `.claude/skills/image-generation/SKILL.md`.
+   - For **Conversational Raw-Footage Editing (Audio-First EDL)**: Route through `.claude/skills/video-use/SKILL.md` and `tools-and-workflows/video-use/helpers/`.
+   - For **Code-Rendered Motion Graphics, Manim Explainers & HeyGen Avatars**: Route to `.claude/skills/` (`apple-launch-film`, `model-showdown`, `animated-chart`, `title-sequence-3d`, `vox-explainer`, `manim-composer`, `manimce-best-practices`, `manim-video`, `heygen-avatar`, `heygen-video`, `heygen-translate`).
    - For **Suno v6 & ElevenLabs Audio**: Use `audio-generation/suno-v6-mastery/` (Variety Off, Max Mode, section Performance Cues) and `.claude/skills/` (`suno-engineer`, `lyric-writer`, `pronunciation-specialist`, `elevenlabs-music`, `elevenlabs-sound-effects`, `elevenlabs-tts`).
    - For **Udio v1.5 / MusicGen / Stable Audio**: Reference `audio-generation/cross-platform-and-tags/` alongside `audio-generation/prompt-anatomy/udio-prompting-guide.md`.
 
