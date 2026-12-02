@@ -31,8 +31,8 @@ sequenceDiagram
 ```
 
 ### Supported Agentic IDEs Out-of-the-Box:
-* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 63 skills via [`.agents/skills.json`](.agents/skills.json).
-* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 63 skills inside [`.claude/skills/`](.claude/skills/).
+* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 161 skills via [`.agents/skills.json`](.agents/skills.json). Browse the organized 9-domain index in [`SKILLS_CATALOG.md`](SKILLS_CATALOG.md).
+* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 161 skills inside [`.claude/skills/`](.claude/skills/).
 * **Cursor**: Automatically reads [`.cursorrules`](.cursorrules).
 * **Windsurf**: Automatically reads [`.windsurfrules`](.windsurfrules).
 * **GitHub Copilot & VS Code**: Automatically reads [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
@@ -73,6 +73,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 ```text
 ├── Prompts Book/
 ├── README.md                                 <-- Master Architecture & Vision (Muhammad Nasir Khan)
+├── SKILLS_CATALOG.md                         <-- 9-Domain Master Index of All 161 AI Video, 3D, Audio & Studio Skills
 ├── AGENT.md                                  <-- Autonomous Agent Routing & Inference Protocol
 ├── CLAUDE.md                                 <-- Claude Code Native Directives & Studio Skills Router
 ├── .cursorrules                              <-- Cursor AI Native Directives
@@ -84,7 +85,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 ├── THIRD_PARTY_NOTICES.md                    <-- Upstream Open-Source Notices
 ├── requirements.txt                          <-- Unified Python Dependencies
 ├── llms.txt                                  <-- Standardized Machine-Readable LLM Ingestion Map
-├── .claude/skills/                           <-- 63 Native Agent Skills (Higgsfield CLI/MCP, Director, Video Prompting, Image Keyframes, Video-Use EDL, Motion Graphics, Manim, HeyGen, Suno v6, ElevenLabs, Research, HyperFrames)
+├── .claude/skills/                           <-- 161 Native Agent Skills Across 9 Production Domains (see SKILLS_CATALOG.md)
 ├── .agents/skills.json                       <-- Native Antigravity Discovery Map pointing to .claude/skills
 │
 ├── video-generation/                         <-- High-End Cinematography & Video Engine
@@ -190,8 +191,10 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 │   └── sfx/                                  <-- Gitignored Sound Effects Library (click, whoosh, pop, ding)
 │
 └── tools-and-workflows/
+    ├── README.md                             <-- Executable Toolkits, MCP Server & Test Suite Index
     ├── prompt_linter.py                      <-- Executable Python Prompt Linter & Quality Auditor
     ├── test_prompt_linter.py                 <-- Automated Unit Test Suite for Prompt Linter
+    ├── test_skills_integrity.py              <-- Automated Integrity Guard (Frontmatter, Catalog Sync, Links, Zero Binaries)
     ├── camera_preset_search.py               <-- Interactive CLI Camera Preset Search Tool
     ├── prompt_compiler.py                    <-- Interactive CLI Master Prompt Compiler
     ├── quick-reference-cheatsheet.md         <-- 1-Page Rapid Copy-Paste Production Cheatsheet
@@ -205,7 +208,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
     │   ├── thumbs.py                         <-- Max-Res Thumbnail Downloader & CSV Indexer
     │   ├── script_check.py                   <-- Automated Retention, AI-Tell & WPM Script Checker
     │   └── YT_API_KEY_SETUP.md               <-- 3-Minute Free YouTube Data API v3 Setup Guide
-    └── hyperframes-edit-kit/                 <-- Code-to-Video HyperFrames Rendering Engine
+    ├── hyperframes-edit-kit/                 <-- Code-to-Video HyperFrames Rendering Engine
         ├── transcribe.py                     <-- Whisper Word-Level Timestamp Extractor
         ├── tighten.py                        <-- FFmpeg Pause Trimming & -14 LUFS Normalization
         ├── captions.py                       <-- Branded .srt & .ass Subtitle Generator

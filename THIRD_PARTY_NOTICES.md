@@ -99,3 +99,68 @@
     - Upstream: [`robonuggets/higgsfield-skill`](https://github.com/robonuggets/higgsfield-skill)
     - Location: `.claude/skills/higgsfield-mcp/SKILL.md` *(modified: renamed skill identifier/folder from `higgsfield` to `higgsfield-mcp` to avoid conflict with the official Higgsfield CLI skill suite)*
     - License: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) — Copyright (c) 2026 RoboLabs
+
+21. **Local FFmpeg Studio Video Editor (`ffmpeg-skill`)**
+    - Upstream: [`kajisho5/ffmpeg-skill`](https://github.com/kajisho5/ffmpeg-skill)
+    - Location: `.claude/skills/ffmpeg-skill/` (`SKILL.md`, `references/`, `scripts/`, `docs/contract.md`)
+    - License: MIT License — Copyright (c) 2026 kajisho5
+
+22. **Remotion Engineering Rules, Post-Production & VideoDB Suite (`everything-claude-code`)**
+    - Upstream: [`affaan-m/everything-claude-code`](https://github.com/affaan-m/everything-claude-code)
+    - Location: `.claude/skills/{remotion-video-creation,video-editing,short-video-distribution,videodb,fal-ai-media,blender-motion-state-inspection}/`
+    - License: MIT License — Copyright (c) 2026 Affaan Mustafa
+
+23. **Remotion Motion Graphics Craft Skill (`claude-remotion-skill`)**
+    - Upstream: [`haidrrrry/claude-remotion-skill`](https://github.com/haidrrrry/claude-remotion-skill)
+    - Location: `.claude/skills/remotion-motion-graphics/`
+    - License: MIT License — Copyright (c) 2025 haidrrrry
+
+24. **Motion Canvas Programmatic Animation Skills (`VideoZero/skills`)**
+    - Upstream: [`VideoZero/skills`](https://github.com/VideoZero/skills)
+    - Location: `.claude/skills/{motion-canvas,motion-canvas-agent,animation-basics}/`
+    - License: Apache License 2.0
+
+25. **AI Film Dramaturgy & Keyframe Directing Skills (`visual-skills`)**
+    - Upstream: [`smixs/visual-skills`](https://github.com/smixs/visual-skills)
+    - Location: `.claude/skills/dramaturgy-video-director/`, `.claude/skills/dramaturgy-image-keyframes/` *(modified: renamed directory/skill identifiers from `video` -> `dramaturgy-video-director` and `image` -> `dramaturgy-image-keyframes`)*
+    - License: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) — Copyright (c) Serge Shima
+
+26. **Official RunwayML Developer & Studio Skills (`runwayml/skills`)**
+    - Upstream: [`runwayml/skills`](https://github.com/runwayml/skills)
+    - Location: `.claude/skills/{runway-dev,runway-dev-models,runway-dev-model-routers,runway-dev-characters,runway-dev-recipes,runway-dev-workflows,runway-dev-setup}/`
+    - License: MIT License — Copyright (c) 2026 RunwayML, Inc.
+
+27. **MiniMax H3 Video Generation Skill (`minimax-h3-video-skill`)**
+    - Upstream: [`ferguslindholm/minimax-h3-video-skill`](https://github.com/ferguslindholm/minimax-h3-video-skill)
+    - Location: `.claude/skills/minimax-h3-video/`
+    - License: MIT License — Copyright (c) 2026 ferguslindholm
+
+28. **Fal.ai Community Media, Cinematography & Pipeline Skills (`fal-ai-community/skills`)**
+    - Upstream: [`fal-ai-community/skills`](https://github.com/fal-ai-community/skills)
+    - Location: `.claude/skills/{fal-workflow,fal-media,fal-models-catalog,fal-prompting,fal-recipes,fal-video-generation,fal-video-production,fal-motion-graphics,fal-shot-craft,fal-script-writer,fal-audio-generation,h3-cinematic-prompter,genmedia,genmedia-workflow,model-routing,video-compositing,reels-creator,storyboard-to-short-film,cinematography,commercial,storytelling,ugc,character-design,character-sheet,branded-graphics,photo-editing,product-ad-campaign,localize-and-repurpose,ecommerce-product-photography,marketing,fan-cam}/`
+    - License: MIT License — Copyright (c) 2026 fal.ai
+
+29. **RunComfy / ComfyUI Cloud Video & Image Skills (`runcomfy-agent-skills`)**
+    - Upstream: [`prime-skills/runcomfy-agent-skills`](https://github.com/prime-skills/runcomfy-agent-skills)
+    - Location: `.claude/skills/{runcomfy-cli,runcomfy-ai-video-generation,runcomfy-wan-2-7,runcomfy-lipsync,runcomfy-ai-avatar-video,runcomfy-controlnet-pose,runcomfy-video-edit,runcomfy-video-extend,runcomfy-video-inpainting,runcomfy-video-outpainting,runcomfy-relight,runcomfy-face-swap,runcomfy-happyhorse}/` *(prefixed generic folder names with `runcomfy-`)*
+    - License: MIT License — Copyright (c) 2026 RunComfy / agentspace-so
+
+30. **Open 3D WebGL Film & Product Reel Capture Skills (`open-3d-skills`)**
+    - Upstream: [`Moh4696/open-3d-skills`](https://github.com/Moh4696/open-3d-skills)
+    - Location: `.claude/skills/{render-reel,scroll-film,frame-capture,alpha-cutout,exploded-view,motion-assets,threejs-scene,cursor-rig,site-check}/`
+    - License: MIT License — Copyright (c) 2026 exploraX
+
+31. **Three.js 3D Graphics, Shaders & Animation Skills (`threejs-skills`)**
+    - Upstream: [`CloudAI-X/threejs-skills`](https://github.com/CloudAI-X/threejs-skills)
+    - Location: `.claude/skills/{threejs-fundamentals,threejs-animation,threejs-lighting,threejs-materials,threejs-geometry,threejs-shaders,threejs-postprocessing,threejs-textures,threejs-loaders,threejs-asset-pipeline,threejs-interaction,threejs-performance,threejs-react-three-fiber}/`
+    - License: MIT License — Copyright (c) 2026 CloudAI-X
+
+32. **Official Spline 3D Scene & Design Connector Skill (`spline-skills`)**
+    - Upstream: [`splinetool/spline-skills`](https://github.com/splinetool/spline-skills)
+    - Location: `.claude/skills/spline/`
+    - License: MIT License — Copyright (c) 2026 Spline
+
+33. **Blender 3D Filmmaking, Animation & Rendering Core Skills (`blender-skills`)**
+    - Upstream: [`arjun988/blender-skills`](https://github.com/arjun988/blender-skills)
+    - Location: `.claude/skills/{blender-director,blender-camera-cinematography,blender-animation,blender-lighting,blender-rendering,blender-compositing,blender-vfx-fx,blender-rigging,blender-lookdev,blender-scene-assembly}/` *(prefixed discipline folders with `blender-`)*
+    - License: MIT License — Copyright (c) 2026 blender-skills contributors

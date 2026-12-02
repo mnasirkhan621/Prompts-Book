@@ -40,22 +40,20 @@ Prompts Book is an open-source, production-grade prompt engineering framework an
 - Audience Bullseye & Hook Machine: 5-Ring audience targeting (`3-2-2` mix) and data-backed hook rubrics. (video-generation/youtube-research-and-scripts/audience-bullseye-and-hooks.md)
 - Viral Script Engineering: 150 WPM pacing, retention arcs, and AI-tell elimination. (video-generation/youtube-research-and-scripts/viral-script-engineering-and-linting.md)
 
-## Agentic Skills & Studio Automation (.claude/skills/ & .agents/skills.json)
-- Video Generation & Directing: cinematic-director, image-generation, video-use, video-prompting, kling-3-prompting, narrative-film-direction, character-continuity, veo, veo-multi-shot, veo-setup, video-loop, shortfilm-prompt, seedance-prompt, seedance-viral-hook
-- Higgsfield AI CLI, Studio & MCP: higgsfield-generate, higgsfield-soul-id, higgsfield-faceless-video, higgsfield-product-photoshoot, higgsfield-youtube-thumbnail, higgsfield-marketplace-cards, higgsfield-brandkit, higgsfield-websites, higgsfield-mcp
-- Code Motion Graphics (HTML/MP4): animated-chart, apple-launch-film, brand-intake, launch-video, loop-cover, milestone-reveal, model-showdown, motion-brief-writer, motion-effects, motion-prompt-writer, newsletter-promo, reel-export, reference-to-motion, title-sequence-3d, vox-explainer
-- Math/Science Explainer & AI Avatars: manim-composer, manimce-best-practices, manim-video, heygen-avatar, heygen-video, heygen-translate
-- Audio, Music & Voice Generation: suno-engineer, lyric-writer, pronunciation-specialist, elevenlabs-music, elevenlabs-sound-effects, elevenlabs-tts
-- Creator Onboarding & Brand: about-me, bullseye, design-system
-- YouTube Research & Strategy: research, analyse, channel-analysis, outlier-pulse, breakout-detector, study, video-breakdown
-- Hooks, Scripting & Code Editing: hook-machine, script, edit
+## Agentic Skills & Studio Automation (161 Skills across 9 Domains -> SKILLS_CATALOG.md)
+- Video Directing, Dramaturgy & Prompting: cinematic-director, dramaturgy-video-director, dramaturgy-image-keyframes, image-generation, video-prompting, kling-3-prompting, narrative-film-direction, character-continuity, veo, veo-multi-shot, veo-setup, video-loop, shortfilm-prompt, seedance-prompt, seedance-viral-hook, minimax-h3-video
+- Official Vendor APIs & CLI Suites (Runway, Higgsfield, Fal, RunComfy): runway-dev*, higgsfield-generate, higgsfield-soul-id, higgsfield-faceless-video, higgsfield-product-photoshoot, higgsfield-youtube-thumbnail, higgsfield-marketplace-cards, higgsfield-brandkit, higgsfield-websites, higgsfield-mcp, fal-workflow, fal-video-generation, fal-video-production, fal-ai-media, storyboard-to-short-film, genmedia*, runcomfy-cli, runcomfy-wan-2-7, runcomfy-lipsync, runcomfy-ai-video-generation
+- Programmatic Code-to-Video (Remotion, Motion Canvas, HyperFrames, Manim): remotion-video-creation, remotion-motion-graphics, motion-canvas, motion-canvas-agent, animation-basics, manim-composer, manimce-best-practices, manim-video, animated-chart, apple-launch-film, brand-intake, launch-video, loop-cover, milestone-reveal, model-showdown, motion-brief-writer, motion-effects, motion-prompt-writer, newsletter-promo, reel-export, reference-to-motion, title-sequence-3d, vox-explainer
+- 3D Cinema, WebGL Reels, Three.js, Spline & Blender: render-reel, scroll-film, frame-capture, alpha-cutout, exploded-view, motion-assets, threejs-scene, threejs-*, spline, blender-director, blender-camera-cinematography, blender-animation, blender-lighting, blender-rendering, blender-compositing, blender-vfx-fx, blender-rigging, blender-lookdev, blender-scene-assembly, blender-motion-state-inspection
+- Local FFmpeg, EDL Post-Production & Distribution: ffmpeg-skill, video-use, video-editing, videodb, short-video-distribution
+- AI Avatars, Audio, Music & YouTube Studio: heygen-avatar, heygen-video, heygen-translate, suno-engineer, lyric-writer, pronunciation-specialist, elevenlabs-music, elevenlabs-sound-effects, elevenlabs-tts, about-me, bullseye, design-system, research, analyse, channel-analysis, outlier-pulse, breakout-detector, study, video-breakdown, hook-machine, script, edit
 - Creator Runtime State: youtube-studio/brand/, youtube-studio/research/, youtube-studio/sfx/, youtube-studio/videos/
 
 ## Executable Tools & MCP
-- Python Prompt Linter: tools-and-workflows/prompt_linter.py
-- Unit Test Suite: tools-and-workflows/test_prompt_linter.py
-- Camera Preset Search CLI: tools-and-workflows/camera_preset_search.py
-- Interactive Prompt Compiler: tools-and-workflows/prompt_compiler.py
+- Full Toolkit Index: tools-and-workflows/README.md
+- Python Prompt Linter & Integrity Tests: tools-and-workflows/prompt_linter.py, test_prompt_linter.py, test_skills_integrity.py
+- Local FFmpeg 41-Tool Suite: .claude/skills/ffmpeg-skill/scripts/
+- Camera Preset Search & Compiler CLI: tools-and-workflows/camera_preset_search.py, prompt_compiler.py
 - Native Model Context Protocol (MCP) Server: tools-and-workflows/mcp-server/server.py
 - Google Veo 3.1 CLI & Loop Tools: tools-and-workflows/veo-tools/veo-generate.ts, veo-multi-generate.ts, assemble-clips.sh, create-loop.sh
 - Video-Use Raw-Footage EDL Helpers: tools-and-workflows/video-use/helpers/render.py, transcribe.py, transcribe_batch.py, pack_transcripts.py, grade.py, timeline_view.py
