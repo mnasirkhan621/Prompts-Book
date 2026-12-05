@@ -1,4 +1,4 @@
-# Master Agent Skills Catalog (`161` Native Skills)
+# Master Agent Skills Catalog (`175` Native Skills)
 
 Unified taxonomy of every Claude Code, Cursor, Codex, and Google Antigravity skill installed under [`.claude/skills/`](.claude/skills/) and auto-discovered via [`.agents/skills.json`](.agents/skills.json). Organized into **9 production domains** spanning directing, foundation model prompting, official vendor CLIs/MCPs, code-to-video engines, 3D/Blender/Three.js, local FFmpeg post-production, avatars, audio, and YouTube research.
 
@@ -13,7 +13,7 @@ Unified taxonomy of every Claude Code, Cursor, Codex, and Google Antigravity ski
 | 5 | [5. RunComfy & ComfyUI Cloud Video Workflows](#5-runcomfy-comfyui-cloud-video-workflows) | **13** | `runcomfy-cli`, `runcomfy-ai-video-generation`, `runcomfy-wan-2-7` |
 | 6 | [6. Programmatic Code-to-Video Engines (Remotion, Motion Canvas, HyperFrames, Manim)](#6-programmatic-code-to-video-engines-remotion-motion-canvas-hyperframes-manim) | **23** | `remotion-video-creation`, `remotion-motion-graphics`, `motion-canvas` |
 | 7 | [7. 3D Cinema, WebGL Reels, Three.js, Spline & Blender Production](#7-3d-cinema-webgl-reels-threejs-spline-blender-production) | **34** | `render-reel`, `scroll-film`, `frame-capture` |
-| 8 | [8. Local FFmpeg Studio, Raw-Footage EDL Editing, Resolve & Distribution](#8-local-ffmpeg-studio-raw-footage-edl-editing-resolve-distribution) | **5** | `ffmpeg-skill`, `video-use`, `video-editing` |
+| 8 | [8. Local FFmpeg Studio, Raw-Footage EDL Editing, Resolve & Distribution](#8-local-ffmpeg-studio-raw-footage-edl-editing-resolve-distribution) | **19** | `ffmpeg-skill`, `video-use`, `talking-head-editor`, `edit-footage-with-code`, `color-grading`, `caption-styles` |
 | 9 | [9. AI Avatars, Audio/Music Generation & YouTube Production Studio](#9-ai-avatars-audiomusic-generation-youtube-production-studio) | **22** | `heygen-avatar`, `heygen-video`, `heygen-translate` |
 
 ## 1. AI Film Direction, Dramaturgy & Cinematography
@@ -201,15 +201,29 @@ Deterministic 60fps Three.js product reels, scroll films, frame capture, alpha c
 
 ## 8. Local FFmpeg Studio, Raw-Footage EDL Editing, Resolve & Distribution
 
-42 local FFmpeg CLI operations, audio-first EDL assembly, DaVinci Resolve Fusion bloom/halo presets, VideoDB capture, and native short-form publishing.
+42 local FFmpeg CLI operations, raw-footage understanding, transcript-driven rough cuts, deterministic EDL assembly, automated talking-head editors, B-roll canvas generators, 3D-LUT/ACES color grading, optical effects/transitions, sidechain audio ducking, 17 styled caption presets, VideoDB capture, and native short-form publishing.
 
 | Skill | Purpose |
 | :--- | :--- |
-| [`ffmpeg-skill`](.claude/skills/ffmpeg-skill/SKILL.md) | Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform e... |
-| [`video-use`](.claude/skills/video-use/SKILL.md) | Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tutor... |
-| [`video-editing`](.claude/skills/video-editing/SKILL.md) | AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through F... |
-| [`videodb`](.claude/skills/videodb/SKILL.md) | Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken an... |
-| [`short-video-distribution`](.claude/skills/short-video-distribution/SKILL.md) | Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native c... |
+| [`ffmpeg-skill`](.claude/skills/ffmpeg-skill/SKILL.md) | Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks. |
+| [`video-use`](.claude/skills/video-use/SKILL.md) | Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tutorials, travel, interviews. |
+| [`video-editing`](.claude/skills/video-editing/SKILL.md) | AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and Descript/CapCut. |
+| [`video-understanding`](.claude/skills/video-understanding/SKILL.md) | Turn a raw video file into full AI understanding via timestamped frames + SRT transcript (`ffmpeg` + `parakeet`/`whisper.cpp`) and produce structured `understanding.md`. |
+| [`talking-head-editor`](.claude/skills/talking-head-editor/SKILL.md) | Turn raw talking-head footage into a finished video: tight cuts without clipping words, studio-clean voice, punch-in reframing, word-timed captions, and HyperFrames motion graphics. |
+| [`edit-footage-with-code`](.claude/skills/edit-footage-with-code/SKILL.md) | Edit raw talking heads, podcasts, vlogs, or courses from text + audio: remove dead air/retakes, output reviewable edit lists, sync graphics on spoken words, and score cuts. |
+| [`talking-head-b-roll`](.claude/skills/talking-head-b-roll/SKILL.md) | Transcribe a talking-head video with word timings, render data-driven JavaScript canvas B-roll graphics synced to speech, and export finished MP4 plus alpha B-roll layer. |
+| [`video-short`](.claude/skills/video-short/SKILL.md) | Turn a raw talking-head recording into a finished `1080x1920` Short, Reel, or TikTok with `edit.md` pacing, B-roll, motion graphics, captions, music, and a frame-by-frame review page. |
+| [`boring-tools`](.claude/skills/boring-tools/SKILL.md) | Edit raw takes as plain-text cut lists (`ffmpeg` + `whisper` + Python) where every cut, caption, crop, and landscape/vertical re-render is deterministic and diffable. |
+| [`video-editing-skill`](.claude/skills/video-editing-skill/SKILL.md) | Execute deterministic video edits from a typed JSON edit request (trim, cut, concat with transitions, speed change, fit/fill/resize, still overlay) with exact source-to-timeline provenance via `ffmpeg-skill`. |
+| [`color-grading`](.claude/skills/color-grading/SKILL.md) | Deterministic colour grading execution: HDR (PQ/HLG) to SDR BT.709 tone mapping, `.cube` 3D LUTs, BT.709/BT.2020 tag rewrites, primary correction, camera matching, and OCIO/ACES transforms. |
+| [`audio-ducking`](.claude/skills/audio-ducking/SKILL.md) | Mix voice over music so every word stays clear: level targets, envelope/sidechain ducking without pumping, and platform loudness mastering (`ffmpeg` + stdlib Python). |
+| [`video-sound`](.claude/skills/video-sound/SKILL.md) | Sound design and audio finishing for raw footage, HyperFrames, and Remotion: dialogue pacing, frame-accurate SFX cue sheets, beat-aligned music beds, LUFS/true-peak grading, and mix audits. |
+| [`footage-effects`](.claude/skills/footage-effects/SKILL.md) | Eight tested visual effects for real footage as `ffmpeg` filter chains, HyperFrames, and Remotion equivalents: glow/bloom, film halation, CRT scanlines, glitch, chromatic aberration, halftone, zoom blur, and wave distortion. |
+| [`transition-craft`](.claude/skills/transition-craft/SKILL.md) | Six beat-synced mathematical transitions (`photo collage`, `Droste recursive zoom`, `tile-flip mosaic`, `bokeh`, `3D photo cloud`, `camera-shake distort cut`) for HyperFrames, Remotion, and FFmpeg. |
+| [`caption-styling`](.claude/skills/caption-styling/SKILL.md) | Style, time, and place subtitles for silent phone viewing: Netflix/BBC reading speed rules, contrast ratios, platform `9:16` safe zones, SRT/VTT validator, and `libass` burn-in recipes. |
+| [`caption-styles`](.claude/skills/caption-styles/SKILL.md) | Seventeen animated caption presets (Hormozi/MrBeast active-word pop, karaoke fill, sliding pill, frosted glass, neon, tilted cards) calibrated to `1-2` frames before speech for HyperFrames/Remotion. |
+| [`videodb`](.claude/skills/videodb/SKILL.md) | Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips. |
+| [`short-video-distribution`](.claude/skills/short-video-distribution/SKILL.md) | Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions, titles, tags, and cover text. |
 
 ## 9. AI Avatars, Audio/Music Generation & YouTube Production Studio
 

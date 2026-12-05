@@ -31,8 +31,8 @@ sequenceDiagram
 ```
 
 ### Supported Agentic IDEs Out-of-the-Box:
-* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 161 skills via [`.agents/skills.json`](.agents/skills.json). Browse the organized 9-domain index in [`SKILLS_CATALOG.md`](SKILLS_CATALOG.md).
-* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 161 skills inside [`.claude/skills/`](.claude/skills/).
+* **Google Antigravity & Gemini CLI**: Automatically reads [`GEMINI.md`](GEMINI.md) and discovers all 175 skills via [`.agents/skills.json`](.agents/skills.json). Browse the organized 9-domain index in [`SKILLS_CATALOG.md`](SKILLS_CATALOG.md).
+* **Claude Code**: Automatically reads [`CLAUDE.md`](CLAUDE.md) and discovers all 175 skills inside [`.claude/skills/`](.claude/skills/).
 * **Cursor**: Automatically reads [`.cursorrules`](.cursorrules).
 * **Windsurf**: Automatically reads [`.windsurfrules`](.windsurfrules).
 * **GitHub Copilot & VS Code**: Automatically reads [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
@@ -73,7 +73,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 ```text
 ├── Prompts Book/
 ├── README.md                                 <-- Master Architecture & Vision (Muhammad Nasir Khan)
-├── SKILLS_CATALOG.md                         <-- 9-Domain Master Index of All 161 AI Video, 3D, Audio & Studio Skills
+├── SKILLS_CATALOG.md                         <-- 9-Domain Master Index of All 175 AI Video, 3D, Audio & Studio Skills
 ├── AGENT.md                                  <-- Autonomous Agent Routing & Inference Protocol
 ├── CLAUDE.md                                 <-- Claude Code Native Directives & Studio Skills Router
 ├── .cursorrules                              <-- Cursor AI Native Directives
@@ -85,7 +85,7 @@ If you are an **AI Assistant, LLM Agent (Claude, ChatGPT, Gemini, Antigravity, C
 ├── THIRD_PARTY_NOTICES.md                    <-- Upstream Open-Source Notices
 ├── requirements.txt                          <-- Unified Python Dependencies
 ├── llms.txt                                  <-- Standardized Machine-Readable LLM Ingestion Map
-├── .claude/skills/                           <-- 161 Native Agent Skills Across 9 Production Domains (see SKILLS_CATALOG.md)
+├── .claude/skills/                           <-- 175 Native Agent Skills Across 9 Production Domains (see SKILLS_CATALOG.md)
 ├── .agents/skills.json                       <-- Native Antigravity Discovery Map pointing to .claude/skills
 │
 ├── video-generation/                         <-- High-End Cinematography & Video Engine

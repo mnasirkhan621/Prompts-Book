@@ -33,7 +33,7 @@ BINARY_EXTS = {
 class TestSkillsIntegrity(unittest.TestCase):
     def test_all_skills_have_valid_unique_frontmatter(self):
         skill_files = sorted(SKILLS_DIR.glob("*/SKILL.md"))
-        self.assertGreaterEqual(len(skill_files), 161)
+        self.assertGreaterEqual(len(skill_files), 175)
 
         names = []
         for sf in skill_files:

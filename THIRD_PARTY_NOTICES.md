@@ -164,3 +164,48 @@
     - Upstream: [`arjun988/blender-skills`](https://github.com/arjun988/blender-skills)
     - Location: `.claude/skills/{blender-director,blender-camera-cinematography,blender-animation,blender-lighting,blender-rendering,blender-compositing,blender-vfx-fx,blender-rigging,blender-lookdev,blender-scene-assembly}/` *(prefixed discipline folders with `blender-`)*
     - License: MIT License — Copyright (c) 2026 blender-skills contributors
+
+34. **Deterministic Color Grading Skill (`color-grading-skill`)**
+    - Upstream: [`kajisho5/color-grading-skill`](https://github.com/kajisho5/color-grading-skill)
+    - Location: `.claude/skills/color-grading/` *(skill files and tests integrated; upstream demo media excluded per binary-free repository policy)*
+    - License: MIT License — Copyright (c) 2026 kajisho5
+
+35. **Deterministic Video Editing Skill (`video-editing-skill`)**
+    - Upstream: [`kajisho5/video-editing-skill`](https://github.com/kajisho5/video-editing-skill)
+    - Location: `.claude/skills/video-editing-skill/` *(skill files and tests integrated; upstream brand assets excluded)*
+    - License: MIT License — Copyright (c) 2026 kajisho5
+
+36. **Real-Footage Post-Production, Sound, Effects, Captions & Transitions (`vargHQ/skills`)**
+    - Upstream: [`vargHQ/skills`](https://github.com/vargHQ/skills)
+    - Location: `.claude/skills/{edit-footage-with-code,video-sound,footage-effects,caption-styles,transition-craft}/`
+    - License: MIT License — Copyright (c) 2026 vargai Inc.
+
+37. **Talking-Head Canvas B-Roll Skill (`b-roll-skills`)**
+    - Upstream: [`iart-ai/b-roll-skills`](https://github.com/iart-ai/b-roll-skills)
+    - Location: `.claude/skills/talking-head-b-roll/`
+    - License: MIT License — Copyright (c) 2026 iart.ai
+
+38. **Vertical Talking-Head Short Editor (`video-short`)**
+    - Upstream: [`petergyang/video-short`](https://github.com/petergyang/video-short)
+    - Location: `.claude/skills/video-short/` *(scripts and workflow integrated; bundled font binaries omitted)*
+    - License: MIT License — Copyright (c) 2026 Peter Yang
+
+39. **Talking-Head Rough-Cut & HyperFrames Editor (`talking-head-editor`)**
+    - Upstream: [`griffinwooldridge/talking-head-editor`](https://github.com/griffinwooldridge/talking-head-editor)
+    - Location: `.claude/skills/talking-head-editor/` *(editing/MG scripts and stylesheets integrated; upstream demo video, raster grain textures, and font binaries omitted)*
+    - License: MIT License — Copyright (c) 2026 Griffin Wooldridge
+
+40. **Text-Driven Video Cut-List Toolkit (`boring-tools`)**
+    - Upstream: [`brookejlacey/boring-tools`](https://github.com/brookejlacey/boring-tools)
+    - Location: `.claude/skills/boring-tools/`
+    - License: MIT License — Copyright (c) 2026 Brooke Lacey
+
+41. **Audio Ducking & Caption Styling Core Skills (`vidmoat/skills`)**
+    - Upstream: [`vidmoat/skills`](https://github.com/vidmoat/skills)
+    - Location: `.claude/skills/{audio-ducking,caption-styling}/`
+    - License: Apache License 2.0 (scripts and templates) and CC-BY-4.0 (editorial documentation) — `vidmoat` contributors
+
+42. **Raw Video Frame & Transcript Understanding Pipeline (`video-understanding`)**
+    - Upstream: [`stevederico/video-understanding`](https://github.com/stevederico/video-understanding)
+    - Location: `.claude/skills/video-understanding/`
+    - License: MIT License — Copyright (c) 2026 Steve Derico
